@@ -1,0 +1,17 @@
+{
+  "name": "pmg-api-developer-experience-dx",
+  "displayName": "Auditing Public APIs and SDKs for Developer Experience (DX) (Kiểm toán Public API và SDK nhằm tối ưu trải nghiệm lập trình viên (DX))",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/pmg-api-developer-experience-dx",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Auditing Public APIs and SDKs for Developer Experience (DX) | Kiểm toán Public API và SDK nhằm tối ưu trải nghiệm lập trình viên (DX) - Đánh giá và nâng cấp Public API, webhook",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply pmg-api-developer-experience-dx (Kiểm toán Public API và SDK nhằm tối ưu trải nghiệm lập trình viên (DX)) to my current task",
+    "Validate inputs and checklist for pmg-api-developer-experience-dx"
+  ]
+}
